@@ -1,4 +1,5 @@
 # Current Doc Information Links:
+##### ***Note: Google Doc links require sharing access; these are not essential for the project but you can email me for access.
 
 #### Final Design Document:  
 https://docs.google.com/document/d/1ARn-zEuzUYTOd2zDw8T4j6_H9ZRCTBrREmU8dkjqwPs/edit?usp=sharing
